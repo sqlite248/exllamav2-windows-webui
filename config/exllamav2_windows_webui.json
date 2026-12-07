@@ -1,0 +1,7 @@
+{
+  "package": "exllamav2-windows-webui",
+  "target": "ExLlamaV2 Windows",
+  "version": "v3.4.4",
+  "arch": "x86_64",
+  "salt": "993989"
+}
