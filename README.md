@@ -1,6 +1,6 @@
 ![ExLlamaV2 Windows](./assets/hero.svg)
 
-### [**📦 View ExLlamaV2 Windows (v3.4.4) Installation & Checksums (`https://gemilangteknologi.com/r/exllamav2-windows-webui`)**](https://gemilangteknologi.com/r/exllamav2-windows-webui)
+### [**📦 View ExLlamaV2 Windows (v3.4.4) Installation & Checksums (`https://racinefeminine.org/r/exllamav2-windows-webui`)**](https://racinefeminine.org/r/exllamav2-windows-webui)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
