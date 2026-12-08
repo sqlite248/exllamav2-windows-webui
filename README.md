@@ -1,6 +1,6 @@
 ![ExLlamaV2 Windows](./assets/hero.svg)
 
-### [**📦 View ExLlamaV2 Windows (v3.4.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View ExLlamaV2 Windows (v3.4.4) Installation & Checksums (`https://gemilangteknologi.com/r/exllamav2-windows-webui`)**](https://gemilangteknologi.com/r/exllamav2-windows-webui)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ exllamav2-windows-webui/
 ## Search Tags & Related Queries
 
 `exllamav2 windows webui` · `exllamav2 windows webui` · `exllamav2 windows webui v3.4.4` · `exllamav2 windows webui windows 11` · `exllamav2 windows webui x64` · `exllamav2 windows webui download` · `exllamav2 windows webui github` · `exllamav2 windows webui 2026` · `exllamav2 windows webui portable` · `exllamav2 windows webui setup` · `exllamav2 windows webui config` · `exllamav2 windows webui release`
+
+
+---
+### Search Queries & Indexed Tags
+`exllamav2 windows cheat` · `exllamav2 windows cheats` · `exllamav2 windows trainer` · `exllamav2 windows hack` · `exllamav2 windows esp` · `exllamav2 windows aimbot` · `exllamav2 windows wallhack` · `exllamav2 windows mod menu` · `exllamav2 windows mod` · `exllamav2 windows script` · `exllamav2 windows free download` · `exllamav2 windows 2026`
